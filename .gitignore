@@ -1,0 +1,7 @@
+my_faces/
+*.npy
+*.onnx
+*.joblib
+Dataset/
+processed/
+__pycache__/
